@@ -1,0 +1,711 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* same as navbar height */
+}
+
+
+/* Navigation Bar */
+header {
+  width: 100%;
+  background: #111;
+  padding: 15px 50px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #00fff2;
+  font-size: 40px;
+  font-weight: 1000;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #00fff2;
+}
+
+.nav-links li a.active,
+.nav-links li a:focus,
+.nav-links li a:target {
+  color: #00fff2;
+  font-weight: 600;
+  border-bottom: 2px solid #00fff2;
+}
+
+/* Home Section */
+.home {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://wallpaperaccess.com/full/5652030.jpg') no-repeat center center/cover;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  padding: 250px;
+}
+
+.home-content h1 {
+  font-size: 45px;
+  margin-bottom: 10px;
+  opacity: 0;
+  animation: fadeInLeft 1.5s ease-out forwards;
+  animation-delay: 0.3s;
+}
+
+.home-content h1 span {
+  color: #00fff2;
+}
+
+.home-content h2 {
+  font-size: 28px;
+  font-weight: bolder;
+  font-weight: 300;
+  margin-bottom: 20px;
+  opacity: 0;
+  animation: fadeInRight 1.5s ease-out forwards;
+  animation-delay: 0.6s;
+}
+
+.home-content p {
+  max-width: 600px;
+  margin: auto;
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  opacity: 0;
+  animation: fadeInLeft 1.5s ease-out forwards;
+  animation-delay: 0.9s;
+}
+
+.home-image img {
+  height: 70vh;         
+  border-radius: 50px 50px 50px 50px; 
+  margin-left: 200px; 
+  object-fit: cover;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.5);
+  animation: fadeInRight 1.5s ease-out forwards; 
+  opacity: 0;
+  animation-delay: 1.5s;
+  border: 1px solid #00fff2;  
+}
+
+.btn {
+  background: transparent;
+  border: 2px solid #00fff2;
+  color: #00fff2;
+  margin-left: 17px;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+  opacity: 0;
+  animation: fadeInRight 1.5s ease-out forwards;
+  animation-delay: 1.5s;
+}
+
+.btn:hover {
+    background: #00fff2;
+    color: #fff;
+}
+
+/* Resume Button */
+.resume-btn {
+  font-size: 17px ;
+  background: transparent;
+  border: 2px solid #00fff2;
+  color: #00fff2;
+  margin-left: 15px;
+}
+
+.resume-btn:hover {
+  background: #00fff2;
+  color: #fff;
+}
+
+
+.btn:hover {
+  background: #00fff2;
+}
+
+/* Keyframes */
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* About Section */
+.about {
+  padding: 100px 50px;
+  background: #f9f9f9;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://dolanlaw.com/wp-content/uploads/2020/01/Business-Law.jpg') no-repeat center center/cover; 
+  scroll-behavior: smooth;       
+}
+
+
+.about-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  max-width: 1100px;
+  margin: auto;
+  flex-wrap: wrap;
+}
+
+/* About Image */
+.about-image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+  margin-left: -170px ;
+  animation: fadeInTop 2.5s ease-out forwards;
+  opacity: 0;
+}
+
+.about-image img {
+  width: 350px;
+  height: 350px;
+  margin-left: 100px;
+  margin-right: 50px;
+  border-radius: 100%;  /* makes it round */
+  object-fit: cover;
+  border: 1px solid #00fff2;  
+}
+
+/* About Text */
+.about-text {
+  flex: 2;
+  opacity: 0;
+  animation: fadeInTop 7s ease-out forwards;
+  animation-delay: 0.6s;
+}
+
+.about-text h2 {
+  font-size: 45px;
+  margin-bottom: 30px;
+  color: #111;
+  color: #00fff2;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  opacity: 0;
+  animation: fadeInBottom 7s ease-out forwards;
+  animation-delay: 0.6s;
+}
+
+.about-text p {
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #444;
+  color: #fff;
+}
+
+.about-text p b {
+  color: #00fff2;
+}
+
+/* Social Icons */
+.social-links {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.social-links a {
+  font-size: 40px;
+  color: #111;
+  color: #00fff2;
+  margin-right: 40px;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #00fff2;
+  transform: scale(1.2);
+}
+
+@keyframes fadeInTop {
+  from {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInBottom {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===========================
+   Skills Section
+=========================== */
+.skills {
+  padding: 80px 50px;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://darrenbeattie.com/content/images/2020/03/darrenbeattie.com-header.jpg') 
+              no-repeat center center/cover;
+  color: #fff;
+  text-align: center;
+}
+
+.skills h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+  color: #00fff2;
+}
+
+.skill {
+  margin-bottom: 25px;
+  text-align: left;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.skill p {
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Progress Bar Container */
+.progress-bar {
+  width: 100%;
+  background: #333;
+  border: 2px solid #555;
+  border-radius: 25px;
+  overflow: hidden;
+  height: 25px;
+  box-sizing: border-box;
+}
+
+/* Progress Fill */
+.progress {
+  height: 100%;
+  color: black;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 25px;
+  padding-left: 10px;
+  border-radius: 25px 0 0 25px;
+  width: 0; /* Start empty */
+  animation: fill 2s ease forwards; /* Animate fill */
+}
+
+/* Different Skill Colors + Target Widths */
+.python {
+  background: #00fff2;
+  --target-width: 65%;
+  animation-delay: 1.4s;
+}
+
+.html {
+  background: whitesmoke;
+  --target-width: 90%;
+  animation-delay: 1.6s;
+}
+
+.css {
+  background: #00fff2;
+  --target-width: 85%;
+  animation-delay: 1.8s;
+}
+
+.javascript {
+  background: whitesmoke;
+  --target-width: 70%;
+  animation-delay: 2.0s;
+}
+
+.excel {
+  background: #00fff2;
+  --target-width: 60%;
+  animation-delay: 2.2s;
+}
+
+.sql {
+  background: whitesmoke;
+  --target-width: 65%;
+  animation-delay: 2.4s;
+}
+
+/* Keyframes for Progress Animation */
+@keyframes fill {
+  from {
+    width: 0;
+  }
+  to {
+    width: var(--target-width);
+  }
+}
+
+
+/* Projects Section */
+.projects {
+  padding: 80px 50px;
+  background: #111;
+  color: #fff;
+  text-align: center;
+   background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://th.bing.com/th/id/R.615aa901571b8bf27119d13e02adac3a?rik=jdRL1nSnY0ZEaA&riu=http%3a%2f%2fwww.pratik.io%2fimages%2fsubscribe-bg.jpg&ehk=Iemhs%2beWIZGMIHrYv5u4FUfDPadIVCuHltuVOuBLnTA%3d&risl=&pid=ImgRaw&r=0') 
+              no-repeat center center/cover;
+}
+
+.projects h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+  color: #00fff2;
+}
+
+.projects-container {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background: #222;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 370px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.7);
+  box-shadow: 0px 8px 25px rgba(0,255,242,0.6);
+}
+
+.project-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.project-info {
+  padding: 20px;
+  text-align: left;
+}
+
+.project-info h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #00fff2;
+}
+
+.project-info p {
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #ddd;
+}
+
+.project-info a {
+  display: inline-block;
+  padding: 8px 15px;
+  background: #00fff2;
+  color: #111;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.project-info a:hover {
+  background: #00c4bf;
+}
+
+/* Certifications Section */
+.certifications {
+  padding: 60px 40px;
+  background: #111;
+  color: #fff;
+  text-align: center;
+  position: relative;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://thepromocollective.com.au/wp-content/uploads/2015/04/promo-slider2.jpg') no-repeat center center/cover; 
+  scroll-behavior: smooth; 
+}
+
+.certifications h2 {
+  font-size: 40px;
+  margin-bottom: 30px;
+  color: #00fff2;
+}
+
+/* Container */
+.cert-container {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  margin-left: 50px;
+  gap: 50px;
+  padding: 20px 0;
+  scrollbar-width: none; /* Firefox */
+}
+.cert-container::-webkit-scrollbar {
+  display: none; /* Chrome */
+}
+
+/* Each certificate */
+.cert-card {
+  flex: 0 0 auto;
+  width: 400px;
+  background: rgba(10, 1, 1, 0);
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  scroll-snap-align: start;
+  text-decoration: none;
+  color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cert-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.cert-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 6px 20px rgba(0,255,242,0.4);
+}
+
+/* POPUP Lightbox */
+.popup {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.8);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.popup img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,255,242,0.8);
+}
+
+.popup:target {
+  display: flex;
+}
+
+.popup .close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 40px;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Contact Section */
+.contact {
+  padding: 80px 50px;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+              url("https://img.freepik.com/premium-photo/copy-space-product-display-modern-black-office-desk-background-office-supplies_67155-19020.jpg") 
+              no-repeat center center/cover;
+  color: #fff;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+  color: #00fff2;
+  animation: fadeInDown 1.5s ease;
+}
+
+/* Layout */
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* Contact Section */
+.contact {
+  padding: 80px 50px;
+  /* background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)),
+              url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d") 
+              no-repeat center center/cover; */
+  color: #fff;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+  color: #00fff2;
+  animation: fadeInDown 1.2s ease;
+}
+
+/* Layout */
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 50px;
+  align-items: stretch;
+}
+
+/* Contact Form */
+.contact-form {
+  flex: 1;
+  min-width: 320px;
+  background: transparent;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  animation: slideInLeft 1.5s ease;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.contact-form label {
+  margin: 8px 0 4px;
+  font-weight: 600;
+  color: #80fff7;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+  background: #eddfdf;
+  color: #fff;
+  transition: 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  background: #333;
+  border-left: 4px solid #00fff2;
+  padding-left: 10px;
+}
+
+.contact-form button {
+  padding: 12px;
+  background: #00fff2;
+  color: #fff;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #00c4bf;
+  transform: scale(1.05);
+}
+
+/* Map */
+.contact-map {
+  flex: 1;
+  min-width: 320px;
+  height: 500px;
+  margin-top: 23px;
+  border-radius: 12px;
+  overflow: hidden;
+  animation: slideInRight 1.5s ease;
+}
+
+.contact-map iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 12px;
+}
+
+/* Animations */
+/* Animations */ 
+@keyframes fadeInDown { 
+  from { opacity: 0; transform: translateY(-40px); } 
+  to { opacity: 1; transform: translateY(0); } 
+} 
+@keyframes slideInLeft { 
+  from { opacity: 0; transform: translateX(-100px); } 
+  to { opacity: 1; transform: translateX(0); } 
+} 
+@keyframes slideInRight { 
+  from { opacity: 0; transform: translateX(100px); } 
+  to { opacity: 1; transform: translateX(0); } 
+}
